@@ -1,0 +1,60 @@
+DAY 1 - PC HARDWARE PASSPORT
+Computer: DESKTOP-2I7RJ1K
+Date: 12/15/2026 21:09:39
+
+====================================
+COMMAND: Get-CimInstance Win32_Processor | Select-Object Name,NumberOfCores,NumberOfLogicalProcessors
+------------------------------------
+
+Name                                           NumberOfCores NumberOfLogicalProcessors
+----                                           ------------- -------------------------
+11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz             4                         8
+
+
+
+
+====================================
+COMMAND: Get-CimInstance Win32_PhysicalMemory | Select-Object Manufacturer,PartNumber,@{N='CapacityGB';E={[math]::Round(.Capacity/1GB,2)}}
+------------------------------------
+
+Manufacturer PartNumber           CapacityGB
+------------ ----------           ----------
+80AD000080AD HMA81GS6AFR8N-UH              8
+80CE000080CE                               8
+
+
+
+
+====================================
+COMMAND: Get-PhysicalDisk | Select-Object FriendlyName,MediaType,BusType,@{N='SizeGB';E={[math]::Round(.Size/1GB,2)}}
+------------------------------------
+
+FriendlyName               MediaType BusType SizeGB
+------------               --------- ------- ------
+SAMSUNG MZVLW256HEHP-000L7 SSD       NVMe    238.47
+
+
+
+
+====================================
+COMMAND: Get-CimInstance Win32_VideoController | Select-Object Name
+------------------------------------
+
+Name                        
+----                        
+NVIDIA T500                 
+Intel(R) Iris(R) Xe Graphics
+
+
+
+
+====================================
+COMMAND: Get-CimInstance Win32_BaseBoard | Select-Object Manufacturer,Product,Version
+------------------------------------
+
+Manufacturer Product Version
+------------ ------- -------
+Dell Inc.    004N73  A00    
+
+
+

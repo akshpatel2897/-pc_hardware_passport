@@ -1,0 +1,7 @@
+component,make_model,key_spec,user_replaceable
+motherboard,Dell Inc. 004N73,Revision A00,no
+CPU,Intel Core i7-1165G7,11th Gen; 4 cores; 8 threads; 2.80 GHz nominal,no
+RAM,HMA81GS6AFR8N-UH; second module model not reported,16 GB (2 x 8 GB),yes
+storage,Samsung MZVLW256HEHP-000L7,NVMe SSD; 238.47 GiB reported,yes
+GPU,NVIDIA T500; Intel Iris Xe Graphics,Discrete and integrated graphics,no
+power source,Dell HA130PM170 (DP/N 07MP1P),130 W AC adapter; 20 V / 6.5 A,yes
