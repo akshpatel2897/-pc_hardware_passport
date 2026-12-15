@@ -1,0 +1,30 @@
+DAY 2 - SLOT USAGE MAP
+Dell Precision 3560 | Dell 004N73
+
+Slot / status / evidence
+RAM DIMM 1: used - Win32_PhysicalMemory: DIMM 1, 8589934592 bytes, Speed 2400.
+RAM DIMM 2: used - Win32_PhysicalMemory: DIMM 2, 8589934592 bytes, Speed 2667.
+Total RAM slots: 2; Win32_PhysicalMemoryArray MemoryDevices = 2.
+M.2 SSD slot 1: used - Get-PhysicalDisk: SAMSUNG MZVLW256HEHP-000L7, NVMe, 256060514304 bytes. Dell specifies one SSD slot for discrete graphics configurations; NVIDIA T500 is present.
+M.2 WLAN 2230: used - Get-PnpDevice: Intel(R) Wi-Fi 6 AX201 160MHz; Dell lists WLAN slot.
+M.2 WWAN 3042: unknown - Dell lists WWAN slot; no WWAN modem identified in supplied device list. Physical presence/occupancy not confirmed.
+SATA ports: unknown - no SATA drive in Get-PhysicalDisk; Dell internal slots list does not specify SATA connectors. Physical count and occupancy cannot be established.
+PCI-Express 0: used (firmware-reported) - Win32_SystemSlot CurrentUsage = 4.
+PCI-Express 1: free (firmware-reported) - Win32_SystemSlot CurrentUsage = 3.
+PCI-Express 2: used (firmware-reported) - Win32_SystemSlot CurrentUsage = 4.
+Physical PCIe expansion connectors: unknown - firmware entries do not establish accessible connectors or their mapping to M.2 slots.
+
+Evidence commands:
+Get-CimInstance Win32_PhysicalMemoryArray
+Get-CimInstance Win32_PhysicalMemory
+Get-PhysicalDisk
+Get-CimInstance Win32_SystemSlot
+Get-PnpDevice -PresentOnly | Select-Object Class,FriendlyName
+CurrentUsage: 3 = Available; 4 = In Use (Win32_SystemSlot).
+
+Manufacturer sources:
+Dell Precision 3560 Setup and Specifications, Internal slots:
+https://www.dell.com/support/manuals/sv-se/precision-15-3560-laptop/precision_3560_ss/Interna-kortplatser?guid=guid-647a9bd6-0be5-4b27-9df1-31e3c269abed&lang=sv-se
+Dell Precision 3560 Statement of Volatility, Table 1:
+https://dl.dell.com/manuals/all-products/esuprt_workstations/esuprt_precision_mobile_workstations/precision-15-3560-laptop_owners-manual4_en-us.pdf
+No physical inspection performed.

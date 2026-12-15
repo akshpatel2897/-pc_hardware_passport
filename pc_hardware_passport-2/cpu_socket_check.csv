@@ -1,0 +1,4 @@
+cpu_model,socket,cores,threads,base_clock,fits_your_board
+Intel Core i7-1165G7,soldered,4,8,2.80 GHz,yes
+Intel Core i5-1135G7,soldered,4,8,2.40 GHz,no
+Intel Core i5-12400,FCLGA1700,6,12,2.50 GHz,no

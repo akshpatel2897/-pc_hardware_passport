@@ -1,0 +1,23 @@
+DAY 2 - CHIPSET DEVICES
+Dell Precision 3560 | Intel PCH-LP platform
+
+Evidence command:
+Get-PnpDevice -PresentOnly | Select-Object Class,FriendlyName
+
+Device | Bus served | Function
+Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft) | USB 3.x | USB peripheral communication
+Intel(R) SMBus - A0A3 | SMBus | Low-speed system management communication
+Intel(R) Serial IO I2C Host Controller - A0E8 | I2C | Communication with low-speed peripherals
+Intel(R) Serial IO I2C Host Controller - A0E9 | I2C | Communication with low-speed peripherals
+Intel(R) SPI (flash) Controller - A0A4 | SPI | Firmware flash communication
+Intel(R) LPC Controller/eSPI Controller (U Premium) - A082 | LPC/eSPI | Embedded and legacy controller communication
+Intel(R) PCI Express Root Port #7 - A0BE | PCIe | Peripheral connectivity
+Intel(R) PCI Express Root Port #9 - A0B0 | PCIe | Peripheral connectivity
+Intel(R) Ethernet Connection (13) I219-V | Ethernet / PCH LAN interface | Wired networking
+Intel Smart Sound Technology BUS | Audio bus | Audio communication
+
+Additional platform storage device:
+Standard NVM Express Controller | PCIe/NVMe | SSD read/write communication
+Note: NVMe controller is present, but its exact upstream CPU/PCH connection is not established by the supplied device list. USB and audio topology is likewise not fully established by device names alone.
+
+Source: Actual Windows command output supplied in slot_evidence.txt. Device names are retained except for normalization of the Smart Sound trademark character. Bus functions are technical interpretations of the controller names. No driver or update tool installed.

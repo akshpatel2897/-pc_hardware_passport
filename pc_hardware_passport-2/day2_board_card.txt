@@ -1,0 +1,41 @@
+DAY 2 - MOTHERBOARD CARD
+Laptop: Dell Precision 3560
+
+COMMAND: Get-CimInstance Win32_BaseBoard
+
+
+Manufacturer : Dell Inc.
+Product      : 004N73
+Version      : A00
+
+
+
+
+
+COMMAND: Get-CimInstance Win32_BIOS
+
+
+Manufacturer      : Dell Inc.
+SMBIOSBIOSVersion : 1.53.0
+ReleaseDate       : 9/3/2026 5:30:00 AM
+
+
+
+
+
+COMMAND: Get-CimInstance Win32_Processor
+
+
+Name                      : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+SocketDesignation         : U3E1
+NumberOfCores             : 4
+NumberOfLogicalProcessors : 8
+
+
+
+
+
+Chipset: Intel PCH-LP
+Form Factor: Proprietary laptop motherboard (not a standard desktop ATX board)
+Source: Dell Precision 3560 Setup and Specifications and Service Manual
+https://www.dell.com/support/product-details/en-in/product/precision-15-3560-laptop/resources/manuals
