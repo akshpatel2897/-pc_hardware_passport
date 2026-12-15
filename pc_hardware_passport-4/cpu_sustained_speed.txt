@@ -1,0 +1,12 @@
+DAY 4 - CPU SUSTAINED SPEED TEST
+Business: AP Textile Design Studio, Surat
+CPU: Intel Core i7-1165G7
+Base Clock: 2.80 GHz
+Logical Processors: 8
+Maximum Duration: 300 seconds
+Time: 60s | CPU Load: 100% | Processor Performance: 132.39% | Estimated Clock: 3.71 GHz
+Time: 120s | CPU Load: 100% | Processor Performance: 122.36% | Estimated Clock: 3.43 GHz
+Time: 180s | CPU Load: 100% | Processor Performance: 132.26% | Estimated Clock: 3.7 GHz
+Time: 240s | CPU Load: 100% | Processor Performance: 132.28% | Estimated Clock: 3.7 GHz
+Time: 300s | CPU Load: 71% | Processor Performance: 132.46% | Estimated Clock: 3.71 GHz
+CPU Load Jobs: Stopped

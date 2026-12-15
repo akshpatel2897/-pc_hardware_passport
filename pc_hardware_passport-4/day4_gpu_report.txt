@@ -1,0 +1,88 @@
+DAY 4 - GPU REPORT
+Business: AP Textile Design Studio, Surat
+System: Dell Precision 3560
+Role: Textile Design Workstation
+
+GPU AND DRIVER INFORMATION
+COMMAND: Get-CimInstance Win32_VideoController
+
+
+Name                        : NVIDIA T500
+GPUType                     : Dedicated
+DriverVersion               : 32.0.15.7344
+DriverDate                  : 6/17/2025 5:30:00 AM
+CurrentHorizontalResolution : 
+CurrentVerticalResolution   : 
+CurrentRefreshRate          : 
+
+Name                        : Intel(R) Iris(R) Xe Graphics
+GPUType                     : Integrated
+DriverVersion               : 32.0.101.7088
+DriverDate                  : 6/17/2026 5:30:00 AM
+CurrentHorizontalResolution : 1920
+CurrentVerticalResolution   : 1080
+CurrentRefreshRate          : 59
+
+
+
+
+
+DXDIAG DISPLAY AND MEMORY INFORMATION
+           Card name: Intel(R) Iris(R) Xe Graphics
+      Display Memory: 8191 MB
+    Dedicated Memory: 128 MB
+       Shared Memory: 8063 MB
+        Current Mode: 1920 x 1080 (32 bit) (60Hz)
+       Monitor Model: unknown
+         Native Mode: 1920 x 1080(p) (59.999Hz)
+      Driver Version: 32.0.101.7088
+    Driver Date/Size: 6/17/2026 5:30:00 AM, 2830016 bytes
+          Driver Version: 32.0.101.7092
+             Driver Date: 09/03/2026
+          Driver Version: 32.0.101.7088
+             Driver Date: 06/17/2026
+          Driver Version: 32.0.101.6881
+             Driver Date: 06/04/2025
+          Driver Version: 27.20.100.8853
+             Driver Date: 10/14/2020
+          Driver Version: 31.0.101.4575
+             Driver Date: 07/11/2023
+          Driver Version: 32.0.101.7084
+             Driver Date: 01/15/2026
+          Driver Version: 30.0.100.9955
+             Driver Date: 10/07/2021
+          Driver Version: 31.0.101.4091
+             Driver Date: 01/24/2023
+          Driver Version: 31.0.101.3959
+             Driver Date: 12/03/2022
+          Driver Version: 27.20.100.9749
+             Driver Date: 06/24/2021
+          Driver Version: 32.0.101.7077
+             Driver Date: 09/16/2025
+          Driver Version: 32.0.101.7026
+             Driver Date: 08/19/2025
+          Driver Version: 31.0.101.3616
+             Driver Date: 09/02/2022
+          Driver Version: 31.0.101.3251
+             Driver Date: 07/15/2022
+          Driver Version: 32.0.101.6556
+             Driver Date: 01/23/2025
+          Driver Version: 27.20.100.9749
+             Driver Date: 06/24/2021
+          Driver Version: 31.0.101.4953
+             Driver Date: 11/07/2023
+          Driver Version: 31.0.101.5333
+             Driver Date: 02/21/2024
+          Driver Version: Unknown
+             Driver Date: Unknown
+          Driver Version: Unknown
+             Driver Date: Unknown
+           Card name: NVIDIA T500
+      Display Memory: 9969 MB
+    Dedicated Memory: 1906 MB
+       Shared Memory: 8063 MB
+        Current Mode: Unknown
+      Driver Version: 32.0.15.7344
+    Driver Date/Size: 6/17/2025 5:30:00 AM, 810128 bytes
+         Driver Version: 6.0.9954.2 (English)
+         Driver Version: 6.0.9954.2 (English)
