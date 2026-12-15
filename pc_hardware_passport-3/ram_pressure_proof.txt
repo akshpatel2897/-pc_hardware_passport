@@ -1,0 +1,44 @@
+DAY 3 - RAM PRESSURE PROOF
+Business: AP Kirana Mart
+
+IDLE MEMORY READING
+Memory Usage: 53.71%
+
+Timestamp              Path                                           CookedValue
+---------              ----                                           -----------
+12/15/2026 10:50:03 PM \\desktop-2i7rj1k\memory\available mbytes             7469
+12/15/2026 10:50:03 PM \\desktop-2i7rj1k\memory\pages/sec        56.6628898034036
+12/15/2026 10:50:05 PM \\desktop-2i7rj1k\memory\available mbytes             7505
+12/15/2026 10:50:05 PM \\desktop-2i7rj1k\memory\pages/sec        32.2395559225872
+12/15/2026 10:50:07 PM \\desktop-2i7rj1k\memory\available mbytes             7528
+12/15/2026 10:50:07 PM \\desktop-2i7rj1k\memory\pages/sec        166.924228259465
+12/15/2026 10:50:09 PM \\desktop-2i7rj1k\memory\available mbytes             7535
+12/15/2026 10:50:09 PM \\desktop-2i7rj1k\memory\pages/sec        188.713024104245
+12/15/2026 10:50:11 PM \\desktop-2i7rj1k\memory\available mbytes             7545
+12/15/2026 10:50:11 PM \\desktop-2i7rj1k\memory\pages/sec        41.4818268116738
+
+
+
+
+PRESSURE MEMORY READING
+Memory Usage: 78.66%
+
+FINAL PRESSURE MEMORY READING
+Memory Usage: 82.95%
+Target Achieved: True
+
+Timestamp              Path                                            CookedValue
+---------              ----                                            -----------
+12/15/2026 10:59:39 PM \\desktop-2i7rj1k\memory\available mbytes              2736
+12/15/2026 10:59:39 PM \\desktop-2i7rj1k\memory\pages/sec         21.4639277230686
+12/15/2026 10:59:41 PM \\desktop-2i7rj1k\memory\available mbytes              2811
+12/15/2026 10:59:41 PM \\desktop-2i7rj1k\memory\pages/sec        0.492508793498254
+12/15/2026 10:59:43 PM \\desktop-2i7rj1k\memory\available mbytes              2891
+12/15/2026 10:59:43 PM \\desktop-2i7rj1k\memory\pages/sec          16.456464423368
+12/15/2026 10:59:45 PM \\desktop-2i7rj1k\memory\available mbytes              2873
+12/15/2026 10:59:45 PM \\desktop-2i7rj1k\memory\pages/sec         22.3848278223711
+12/15/2026 10:59:47 PM \\desktop-2i7rj1k\memory\available mbytes              2854
+12/15/2026 10:59:47 PM \\desktop-2i7rj1k\memory\pages/sec         10.4785864845894
+
+
+

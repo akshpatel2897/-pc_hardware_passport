@@ -1,0 +1,40 @@
+DAY 3 - RAM REPORT
+Business: AP Kirana Mart, Ahmedabad
+Branches: 3
+System: Billing PC - Dell Precision 3560
+
+COMMAND: Get-CimInstance Win32_PhysicalMemory
+
+
+DeviceLocator        : DIMM 1
+Manufacturer         : 80AD000080AD
+PartNumber           : HMA81GS6AFR8N-UH    
+CapacityGB           : 8
+SMBIOSMemoryType     : 26
+DDRGeneration        : DDR4
+Speed                : 2400
+ConfiguredClockSpeed : 2400
+
+DeviceLocator        : DIMM 2
+Manufacturer         : 80CE000080CE
+PartNumber           :                     
+CapacityGB           : 8
+SMBIOSMemoryType     : 26
+DDRGeneration        : DDR4
+Speed                : 2667
+ConfiguredClockSpeed : 2400
+
+
+
+
+
+COMMAND: Get-CimInstance Win32_PhysicalMemoryArray
+
+
+MemoryDevices : 2
+
+
+
+
+Total RAM: 16 GB
+Slots Used: 2 out of 2

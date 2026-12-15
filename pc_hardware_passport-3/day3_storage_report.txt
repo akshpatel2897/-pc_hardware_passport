@@ -1,0 +1,18 @@
+DAY 3 - STORAGE REPORT
+Business: AP Kirana Mart, Ahmedabad
+System: Dell Precision 3560
+
+COMMAND: Get-PhysicalDisk
+
+
+FriendlyName      : SAMSUNG MZVLW256HEHP-000L7
+MediaType         : SSD
+BusType           : NVMe
+CapacityGB        : 256.06
+CapacityGiB       : 238.47
+HealthStatus      : Healthy
+OperationalStatus : OK
+
+
+
+
