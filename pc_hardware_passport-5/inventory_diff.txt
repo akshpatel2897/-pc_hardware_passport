@@ -1,0 +1,1 @@
+PASS: Before and after hardware inventories are identical.

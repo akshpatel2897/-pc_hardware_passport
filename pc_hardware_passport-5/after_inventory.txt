@@ -1,0 +1,59 @@
+DAY 5 - HARDWARE INVENTORY
+AP Institute of Technology - Computer Lab Block A
+
+COMMAND: Get-CimInstance Win32_PhysicalMemory
+
+
+DeviceLocator        : DIMM 1
+Manufacturer         : 80AD000080AD
+PartNumber           : HMA81GS6AFR8N-UH    
+Capacity             : 8589934592
+SMBIOSMemoryType     : 26
+Speed                : 2400
+ConfiguredClockSpeed : 2400
+
+DeviceLocator        : DIMM 2
+Manufacturer         : 80CE000080CE
+PartNumber           :                     
+Capacity             : 8589934592
+SMBIOSMemoryType     : 26
+Speed                : 2667
+ConfiguredClockSpeed : 2400
+
+
+
+
+
+COMMAND: Get-PhysicalDisk
+
+
+FriendlyName : SAMSUNG MZVLW256HEHP-000L7
+MediaType    : SSD
+BusType      : NVMe
+Size         : 256060514304
+
+
+
+
+
+COMMAND: Get-CimInstance Win32_Processor
+
+
+Name                      : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+NumberOfCores             : 4
+NumberOfLogicalProcessors : 8
+
+
+
+
+
+COMMAND: Get-CimInstance Win32_VideoController
+
+
+Name : Intel(R) Iris(R) Xe Graphics
+
+Name : NVIDIA T500
+
+
+
+
